@@ -22,7 +22,7 @@ def main():
     soup = BeautifulSoup(response.text, 'html.parser')
     articles = soup.find_all('article', class_='tm-articles-list__item')
 
-    print(f'🔍 Всего статей на странице: {len(articles)}\n')
+
 
     found_count = 0
 
@@ -55,7 +55,7 @@ def main():
             full_link = f"https://habr.com{link}" if not link.startswith('http') else link
             print(f"{date} – {title_text} – {full_link}")
 
-    print(f"\n🎯 Найдено статей с ключевыми словами: {found_count}")
+
 
 
 if __name__ == '__main__':
