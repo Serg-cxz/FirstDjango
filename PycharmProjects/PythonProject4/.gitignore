@@ -1,0 +1,12 @@
+# Логи
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
